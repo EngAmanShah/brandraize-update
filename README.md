@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/logo.png" alt="Brandraize" width="220" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="public/logo-wite.png" />
+  <img src="public/logo%20b.png" alt="Brandraize" width="260" />
+</picture>
 
 # Brandraize — Agency Website
 
